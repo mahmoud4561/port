@@ -1,0 +1,97 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+body{
+    font-family: "Inter", sans-serif;
+    color: #030616;
+}
+
+header{
+    text-align: center;
+    background: #F8FAFC;
+    padding:60px 20px;
+}
+
+header h1{
+  font-size: clamp(26px, 4vw, 36px);
+}
+
+header p{
+    font-size: 16px;
+    font-weight: 400;
+    padding-top: 15px;
+}
+
+main{
+    gap: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 20px;
+    max-width: 700px;
+    margin: auto;
+}
+main div{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+main h3{
+    font-size: 24px;
+    font-weight: 600;
+}
+
+ p{
+    font-size: 13px;
+    font-weight: 400;
+}
+
+main ul,ol{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 14px;
+    font-weight: 400;
+    padding-left: 20px;
+}
+
+ul .bold{
+    font-weight: bold;
+}
+
+.color{
+    color: #4E80EE;
+}
+
+hr{
+    width: 550px;
+    border: none;
+    height: 1px;
+    background-color: #D2D5DA;
+}
+
+@media (max-width: 640px){
+
+header{
+    padding:40px 15px;
+}
+
+main{
+    padding:40px 15px;
+}
+
+main h3{
+    font-size:20px;
+}
+
+p{
+    font-size:14px;
+}
+
+main ul, ol{
+    font-size:13px;
+}
+
+}
